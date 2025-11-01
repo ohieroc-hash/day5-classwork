@@ -19,7 +19,7 @@ spec:
     spec:
       containers:
       - name: frontend
-        image: successtech/bbf5:latest
+        image: bestchris/frontend:day5-classwork
         ports:
         - containerPort: 80
         volumeMounts:
